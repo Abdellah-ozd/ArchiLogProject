@@ -21,7 +21,7 @@ public class MainServeur {
             livreJava.reservation(abonneAdulte);
 
             System.out.println("[Test 2] Abdellah tente de RE-réserver le même livre...");
-            livreJava.reservation(abonneAdulte); // Ça devrait péter une exception !
+            livreJava.reservation(abonneAdulte);
         } catch (ReservationException e) {
             System.err.println("ERREUR CATCHÉE (C'est normal) : " + e.getMessage());
         }
